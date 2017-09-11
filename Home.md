@@ -8,6 +8,6 @@ Jumper wires soldered on the board. Here red is used for +3.3 V power supply, bl
 
 [[https://github.com/oh7bf/RPiAOneI2cSensors/blob/master/Images/20170910_211856.jpg|alt=RPiAOneI2cSensorsBoard2]]
 
-Three I2C breakout boards fitted into 20-pin header.
+Three I2C breakout boards fitted into 20-pin header. Pins have to match the wired +3.3 V supply, ground, SDA and SCL signals. Raspberry Pi maybe damaged due to wiring mistake.
 
 [[https://github.com/oh7bf/RPiAOneI2cSensors/blob/master/Images/20170910_212232.jpg|alt=RPiAOneI2cSensorsBoard3]]
